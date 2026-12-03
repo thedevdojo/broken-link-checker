@@ -1,0 +1,21 @@
+{
+  "manifest": 1,
+  "id": "broken-links",
+  "name": "Broken Link Checker",
+  "version": "1.0.0",
+  "tagline": "Find every link, picture and #section that leads nowhere, and fix it in place.",
+  "description": "Reads every page of your draft the way a visitor is served it and lists each link to a page that is not there, each missing picture or file, each #section that does not exist and each link to another website that is gone. Change a link where it is written, send its old address on with a redirect, or hand the list to the AI.",
+  "author": { "name": "DevDojo", "url": "https://devdojo.com" },
+  "category": "SEO",
+  "icon": "icon.svg",
+  "readme": "README.md",
+  "permissions": [
+    { "id": "site:read", "reason": "To read every page of the draft as a visitor gets it." },
+    { "id": "site:write", "reason": "To change a link where it is written, when you ask." },
+    { "id": "redirects:write", "reason": "To send an old address on to a new one, when you ask." },
+    { "id": "network", "reason": "To check that links to other websites still answer." }
+  ],
+  "contributes": {
+    "commands": [{ "id": "open", "title": "Check Broken Links" }]
+  }
+}
